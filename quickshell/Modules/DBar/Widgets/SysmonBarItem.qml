@@ -57,7 +57,7 @@ Grid {
     DeviceIcon {
         visible: !!root.value.icon && !(root.glyph && root.style === "ring")
         name: root.value.icon ?? ""
-        size: root.value.main ? root.iconSize : root.iconSize - Theme.spacingXS
+        size: root.iconSize
         color: root.value.main || root.value.level > 0 ? root.tone : Theme.surfaceVariantText
     }
 
